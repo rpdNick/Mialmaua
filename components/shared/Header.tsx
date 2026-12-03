@@ -3,7 +3,7 @@ import { Navbar } from './Navbar';
 import Image from 'next/image';
 import { Container } from './Container';
 import { CartBadge } from '@/components/cart/CartBadge';
-import { LoginButton } from '@/components/auth/LoginButton';
+import { AuthControls } from '@/components/auth/AuthControls';
 
 export function Header() {
   return (
@@ -16,7 +16,7 @@ export function Header() {
         <Navbar />
 
         <div className="flex items-center gap-3">
-          <LoginButton />
+          <AuthControls />
           <CartBadge />
         </div>
       </Container>
